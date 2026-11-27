@@ -146,6 +146,29 @@ section {
   }
 }
 
+#about .section-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+#about .section-title p {
+  max-width: 58ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+
+@media (min-width: 992px) {
+  #about .about-card {
+    margin-left: 0;
+    margin-right: auto;
+  }
+}
+
+
 .nav-menu {
   padding: 0;
   display: block;
@@ -925,5 +948,272 @@ section {
   .about-card,
   .services .icon-box {
     padding: 24px;
+  }
+}
+
+/* Liquid glass / procedural signal field */
+:root {
+  --bg: #070a12;
+  --bg-soft: #0d1322;
+  --surface: rgba(15, 22, 38, 0.62);
+  --surface-strong: rgba(18, 27, 46, 0.82);
+  --surface-light: rgba(28, 39, 61, 0.62);
+  --text: #f3f6ff;
+  --muted: #a1aec5;
+  --muted-strong: #d1daea;
+  --line: rgba(210, 225, 255, 0.14);
+  --accent: #8cf4dc;
+  --accent-strong: #72b7ff;
+  --accent-warm: #f5b6ff;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse at 18% 8%, rgba(59, 130, 246, 0.12), transparent 35rem),
+    radial-gradient(ellipse at 82% 22%, rgba(174, 105, 255, 0.10), transparent 32rem),
+    radial-gradient(ellipse at 55% 78%, rgba(48, 215, 190, 0.07), transparent 38rem),
+    linear-gradient(180deg, #080b14 0%, #0b1020 52%, #080b14 100%);
+  background-attachment: fixed;
+}
+
+/* A quiet graph-paper field gives the hero a procedural, systems-inspired texture. */
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(202, 220, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(202, 220, 255, 0.035) 1px, transparent 1px),
+    radial-gradient(circle, rgba(177, 203, 255, 0.5) 1px, transparent 1.5px);
+  background-size: 56px 56px, 56px 56px, 56px 56px;
+  mask-image: radial-gradient(ellipse at 58% 35%, #000 0%, transparent 76%);
+}
+
+.hero-orb {
+  filter: blur(48px);
+  opacity: 0.48;
+}
+
+.orb-one {
+  background: rgba(83, 151, 255, 0.27);
+}
+
+.orb-two {
+  background: rgba(207, 119, 255, 0.19);
+}
+
+#header {
+  display: flex;
+  align-items: center;
+  padding-left: 18px;
+}
+
+.nav-menu > ul {
+  padding: 10px;
+  border: 1px solid rgba(219, 231, 255, 0.12);
+  border-radius: 28px;
+  background: rgba(12, 17, 30, 0.54);
+  box-shadow: 0 18px 52px rgba(0, 0, 0, 0.3), inset 0 1px rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+
+.nav-menu a,
+.nav-menu a:focus {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(219, 231, 255, 0.07);
+}
+
+.nav-menu a:hover,
+.nav-menu .active,
+.nav-menu .active:focus,
+.nav-menu li:hover > a {
+  color: #07111b;
+  background: linear-gradient(135deg, #9af5df, #91bdff);
+  box-shadow: 0 10px 32px rgba(99, 190, 255, 0.2), inset 0 1px rgba(255, 255, 255, 0.75);
+}
+
+.hero-panel,
+.about-card,
+.resume-side-card,
+.contact-panel,
+.services .icon-box {
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.09), transparent 38%),
+    linear-gradient(155deg, rgba(20, 31, 52, 0.78), rgba(10, 15, 27, 0.68));
+  border: 1px solid rgba(218, 231, 255, 0.16);
+  box-shadow: var(--shadow), inset 0 1px rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+}
+
+.hero-panel::before,
+.about-card::before,
+.resume-side-card::before,
+.contact-panel::before,
+.services .icon-box::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.62), transparent);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.hero-panel,
+.about-card,
+.resume-side-card,
+.contact-panel,
+.services .icon-box {
+  overflow: hidden;
+}
+
+.metric-card,
+.cert-card,
+.capability-chip {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.018));
+  border-color: rgba(218, 231, 255, 0.11);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.07);
+}
+
+.cert-card:hover,
+.services .icon-box:hover {
+  border-color: rgba(140, 244, 220, 0.42);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.28), 0 0 32px rgba(114, 183, 255, 0.08), inset 0 1px rgba(255, 255, 255, 0.1);
+}
+
+.primary-cta,
+.send-mail,
+.back-to-top {
+  background: linear-gradient(135deg, #a3f6dc, #8abaff);
+  box-shadow: 0 14px 38px rgba(92, 177, 255, 0.2), inset 0 1px rgba(255, 255, 255, 0.68);
+}
+
+.secondary-cta,
+.social-links a,
+.mobile-nav-toggle {
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(218, 231, 255, 0.14);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+#footer {
+  background: rgba(7, 10, 18, 0.44);
+}
+
+@media (max-width: 991px) {
+  #header {
+    display: block;
+    background: rgba(8, 12, 22, 0.78);
+    backdrop-filter: blur(22px) saturate(135%);
+    -webkit-backdrop-filter: blur(22px) saturate(135%);
+  }
+
+  .nav-menu > ul {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.hero-panel,
+.about-card,
+.resume-side-card,
+.contact-panel,
+.services .icon-box {
+  position: relative;
+}
+
+/* Keep the desktop navigation dock narrow; labels float beside it instead of
+   stretching the translucent tray around the whole menu. */
+@media (min-width: 992px) {
+  #header {
+    width: 94px;
+    padding: 20px 12px;
+    overflow: visible;
+  }
+
+  .nav-menu > ul {
+    width: 68px;
+    padding: 5px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+
+  .nav-menu > ul > li + li {
+    margin-top: 8px;
+  }
+
+  .nav-menu a,
+  .nav-menu a:focus,
+  .nav-menu a:hover,
+  .nav-menu .active,
+  .nav-menu .active:focus,
+  .nav-menu li:hover > a {
+    position: relative;
+    width: 56px;
+    min-height: 56px;
+    justify-content: center;
+    padding: 12px;
+    overflow: visible;
+    border-radius: 50%;
+  }
+
+  .nav-menu a span,
+  .nav-menu a:focus span {
+    position: absolute;
+    left: calc(100% + 12px);
+    top: 50%;
+    z-index: 2;
+    width: max-content;
+    padding: 9px 13px;
+    border: 1px solid rgba(219, 231, 255, 0.14);
+    border-radius: 999px;
+    background: rgba(12, 17, 30, 0.86);
+    color: var(--text);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3), inset 0 1px rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    opacity: 0;
+    transform: translate(4px, -50%);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .nav-menu a:hover span,
+  .nav-menu a:focus-visible span,
+  .nav-menu li:hover > a span {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+
+  .nav-menu .active span,
+  .nav-menu .active:focus span {
+    opacity: 0;
+    width: max-content;
+    transform: translate(4px, -50%);
+  }
+
+  .nav-menu .active:hover span,
+  .nav-menu .active:focus-visible span,
+  .nav-menu li:hover > .active span {
+    opacity: 1;
+    transform: translate(0, -50%);
   }
 }
