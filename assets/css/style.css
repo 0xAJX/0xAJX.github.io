@@ -334,13 +334,13 @@ section {
 #hero h1 {
   font-size: clamp(2.15rem, 4.5vw, 3.7rem);
   line-height: 1.02;
-  max-width: 560px;
+  max-width: 720px;
   margin: 14px 0 18px;
 }
 
 .hero-copy {
   font-size: 1rem;
-  max-width: 560px;
+  max-width: 680px;
   margin-bottom: 14px;
 }
 
