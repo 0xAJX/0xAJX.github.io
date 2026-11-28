@@ -29,7 +29,12 @@ The portfolio contains role titles, employers, dates, and education. It lists ex
 
 ## Selected work
 
-See the portfolio's selected work section for projects, articles, and external project links: [Selected work](https://jadhav.io/#portfolio).
+- [Selected work](https://jadhav.io/#portfolio): Projects, articles, and templates featured in the portfolio.
+- [Step Functions for EMR](https://medium.com/@0xAJ/creating-a-batch-processing-pipeline-using-step-functions-for-emr-part-1-cff390f524fd): Article about an EMR batch processing pipeline.
+- [Postgres on EC2](https://medium.com/@0xAJ/how-to-setup-postgres-on-ec2-and-allow-access-4333b23a6261): Article about setting up PostgreSQL on Amazon EC2.
+- [Open World](https://github.com/0xAJX/OpenWorld): Mobile app project repository.
+- [Online Product Sales Analysis](https://github.com/0xAJX/Analysis-of-Parameters-Influencing-Online-Product-Sales): Data science and machine learning project.
+- [DSA Tracker Template](https://www.notion.com/templates/data-structures-algorithms-tracker): Notion template for tracking data structures and algorithms.
 
 ## Contact
 
