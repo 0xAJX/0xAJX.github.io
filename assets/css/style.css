@@ -292,7 +292,7 @@ section {
 
 @media (min-width: 992px) {
   #hero {
-    padding-left: 120px;
+    padding-left: 0;
   }
 }
 
