@@ -210,42 +210,6 @@ section {
   white-space: nowrap;
 }
 
-@media (min-width: 992px) {
-  .nav-menu a,
-  .nav-menu a:focus {
-    width: 58px;
-    justify-content: center;
-    padding: 14px;
-  }
-
-  .nav-menu a span,
-  .nav-menu a:focus span {
-    opacity: 0;
-    width: 0;
-    transform: translateX(6px);
-    transition: all 0.25s ease;
-  }
-
-  .nav-menu a:hover,
-  .nav-menu a:focus:hover,
-  .nav-menu .active,
-  .nav-menu .active:focus,
-  .nav-menu li:hover > a {
-    width: 100%;
-    justify-content: flex-start;
-  }
-
-  .nav-menu a:hover span,
-  .nav-menu a:focus:hover span,
-  .nav-menu .active span,
-  .nav-menu .active:focus span,
-  .nav-menu li:hover > a span {
-    opacity: 1;
-    width: auto;
-    transform: translateX(0);
-  }
-}
-
 .nav-menu a:hover,
 .nav-menu .active,
 .nav-menu .active:focus,
